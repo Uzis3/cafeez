@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Warm coffee-brown palette */
+  --primary:       107  63  26;   /* rich espresso brown  */
+  --primary-dark:   61  32  16;   /* dark roast            */
+  --primary-slate: 139 102  81;   /* latte mid-tone        */
+  --accent:        212 168  67;   /* warm gold             */
+  --accent-light:  232 197 106;   /* honey gold            */
+  --accent-dark:   184 140  46;   /* deep amber            */
+  --neutral:       248 244 238;   /* warm cream            */
+  --neutral-dim:   232 224 213;   /* parchment             */
+  --silver:        160 148 138;   /* warm gray             */
+  --ink:            26  20  16;   /* near-black with warmth*/
+}
+
+html {
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--neutral));
+  color: rgb(var(--ink));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
